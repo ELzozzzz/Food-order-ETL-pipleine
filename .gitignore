@@ -1,0 +1,10 @@
+.env
+secrets/
+*key*.json
+profiles.yml
+.venv/
+__pycache__/
+*.parquet
+dbt/target/
+dbt/logs/
+airflow/logs/
